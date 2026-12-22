@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>LINK OC KD</title>
+    <title>@IIKHAEDAz • Pastel Chat & Profile</title>
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Font Awesome Icons (No Emojis) -->
@@ -402,6 +402,18 @@
             box-shadow: 0 4px 18px rgba(251, 191, 36, 0.14);
         }
 
+        .card-tensor {
+            background: linear-gradient(135deg, #f5efff 0%, #ffffff 100%);
+            border: 1px solid #dfd0ff;
+            color: #6749a6;
+        }
+        body.night-mode .card-tensor {
+            background: linear-gradient(135deg, rgba(124, 77, 255, 0.34) 0%, rgba(36, 22, 66, 0.74) 100%);
+            border-color: rgba(192, 132, 252, 0.44);
+            color: #f3e8ff;
+            box-shadow: 0 4px 18px rgba(168, 85, 247, 0.2);
+        }
+
         /* Quick Chips & Input */
         .quick-chip {
             background: rgba(255, 255, 255, 0.9);
@@ -795,6 +807,7 @@
                             <a href="https://discord.gg/dCQugKsjTx" target="_blank" rel="noopener noreferrer" class="text-[9px] font-semibold px-2.5 py-0.5 rounded-full bg-[#e8ecff] text-[#4e5ca8] hover:opacity-85 transition">Discord</a>
                             <a href="https://www.tiktok.com/@llkhaedazz?_r=1&_t=ZS-9CFlKF1bKkO" target="_blank" rel="noopener noreferrer" class="text-[9px] font-semibold px-2.5 py-0.5 rounded-full bg-[#ffe6f1] text-[#b35380] hover:opacity-85 transition">TikTok</a>
                             <a href="https://ooc-library.vercel.app/" target="_blank" rel="noopener noreferrer" class="text-[9px] font-semibold px-2.5 py-0.5 rounded-full bg-[#fff4d6] text-[#9c7634] hover:opacity-85 transition">All OOC</a>
+                            <a href="https://tensor.art/u/960637688417879934" target="_blank" rel="noopener noreferrer" class="text-[9px] font-semibold px-2.5 py-0.5 rounded-full bg-[#f1e8ff] text-[#6d48b5] hover:opacity-85 transition">Tensor.art</a>
                         </div>
                     </div>
 
@@ -855,6 +868,20 @@
                                 <div class="leading-tight">
                                     <div class="text-[11px] font-bold">All OOC Library</div>
                                     <div class="text-[9px] opacity-75">คลังรวมเนื้อหา OOC ทั้งหมด</div>
+                                </div>
+                            </div>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-[10px] opacity-60 pr-1"></i>
+                        </a>
+
+                        <!-- Tensor.art Link -->
+                        <a href="https://tensor.art/u/960637688417879934" target="_blank" rel="noopener noreferrer" onclick="playChime(900)" class="link-card card-tensor flex items-center justify-between p-2.5 rounded-2xl">
+                            <div class="flex items-center gap-2.5">
+                                <div class="w-8 h-8 rounded-xl bg-white/90 text-[#8b5cf6] flex items-center justify-center shadow-2xs shrink-0">
+                                    <i class="fa-solid fa-wand-magic-sparkles text-sm"></i>
+                                </div>
+                                <div class="leading-tight">
+                                    <div class="text-[11px] font-bold">Tensor.art</div>
+                                    <div class="text-[9px] opacity-75">แกลเลอรีและผลงาน AI ของ @IIKHAEDAz</div>
                                 </div>
                             </div>
                             <i class="fa-solid fa-arrow-up-right-from-square text-[10px] opacity-60 pr-1"></i>
@@ -1159,6 +1186,9 @@
             }
             if (lower.includes('ooc') || lower.includes('คลัง')) {
                 return 'All OOC Library เป็นคลังรวมเนื้อหา OOC ทั้งหมดเลยค่ะ กดการ์ดสีครีมด้านบนเข้าไปอ่านได้เลยนะคะ!';
+            }
+            if (lower.includes('tensor') || lower.includes('เทนเซอร์') || lower.includes('ai') || lower.includes('ภาพ')) {
+                return 'แวะชมผลงานใน Tensor.art ได้เลยนะคะ กดการ์ดสีม่วงพาสเทลด้านบนเข้าไปดูได้เลยค่ะ!';
             }
             if (lower.includes('ทักทาย') || lower.includes('สวัสดี') || lower.includes('หวัดดี') || lower.includes('hi') || lower.includes('hello')) {
                 return 'สวัสดีค่ะ! ยินดีที่ได้รู้จักนะคะ แวะไปคุยกันต่อใน Discord หรือดูคลิปใน TikTok ได้เลยค่ะ!';
